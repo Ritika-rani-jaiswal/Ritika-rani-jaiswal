@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Ritika! 👋
 
-<!--
-**Ritika-rani-jaiswal/Ritika-rani-jaiswal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning HTML, CSS, JavaScript and Python.
+
+🤖 Interested in Artificial Intelligence, Cybersecurity and IoT.
+
+📚 Exploring new technologies and building my technical skills.
+
+My Interests
+
+- Web Development
+- Artificial Intelligence
+- Problem Solving
+- Software Development
+
+Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/ritika-rani-jaiswal-265a6837b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+Learning | Building | Growing 🚀
